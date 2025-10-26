@@ -1,0 +1,1 @@
+Linux lars-laptop 6.17.5-arch1-1-custom #1 SMP PREEMPT_DYNAMIC Sun, 26 Oct 2025 19:58:38 +0000 x86_64 GNU/Linux
