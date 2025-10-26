@@ -1,0 +1,31 @@
+
+=== ANALYSIS ===
+
+1. Checking for 'psp enabled' message...
+   Found 1 occurrence(s) of 'psp enabled'
+1035:[    0.772343] ccp 0000:c3:00.2: psp enabled
+
+2. Checking for PSP timeout error...
+   FOUND: PSP timeout error present
+1783:[   56.979026] ccp 0000:c3:00.2: tee: command 0x5 timed out, disabling PSP
+
+3. Checking for 'TEE enact cmd failed' errors...
+   Found 24 occurrence(s) of 'TEE enact cmd failed'
+   First 5 occurrences:
+1784:[   56.979053] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+1790:[   57.990641] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+1796:[   59.013702] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+1802:[   60.040868] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+1808:[   61.070690] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+
+4. CCP/PSP device status...
+[    0.322621] pci 0000:c3:00.2: [1022:17e0] type 00 class 0x108000 PCIe Endpoint
+[    0.322646] pci 0000:c3:00.2: BAR 2 [mem 0xa0200000-0xa02fffff]
+[    0.322649] pci 0000:c3:00.2: BAR 5 [mem 0xa044e000-0xa044ffff]
+[    0.322654] pci 0000:c3:00.2: enabling Extended Tags
+[    0.394945] pci 0000:c3:00.2: Adding to iommu group 19
+[    0.771151] ccp 0000:c3:00.2: tee enabled
+[    0.772331] ccp 0000:c3:00.2: psp: TSME enabled
+[    0.772343] ccp 0000:c3:00.2: psp enabled
+[   56.979026] ccp 0000:c3:00.2: tee: command 0x5 timed out, disabling PSP
+

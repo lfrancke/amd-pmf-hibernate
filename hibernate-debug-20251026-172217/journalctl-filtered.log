@@ -1,0 +1,32 @@
+Oct 26 17:21:40 archlinux kernel: ccp 0000:c3:00.2: tee enabled
+Oct 26 17:21:40 archlinux kernel: ccp 0000:c3:00.2: psp: TSME enabled
+Oct 26 17:21:40 archlinux kernel: ccp 0000:c3:00.2: psp enabled
+Oct 26 17:21:41 archlinux kernel: amdgpu 0000:c3:00.0: amdgpu: detected ip block number 3 <psp>
+Oct 26 17:21:55 lars-laptop kernel: amd-pmf AMDI0105:00: registered PMF device successfully
+Oct 26 17:24:32 lars-laptop kernel:  snd_hda_codec_realtek_lib soundwire_bus snd_hda_codec_generic snd_soc_sdca snd_hda_codec_atihdmi snd_hda_codec_hdmi snd_soc_core mt7925e snd_hda_intel snd_compress mt7925_common ac97_bus snd_hda_codec mt792x_lib snd_pcm_dmaengine snd_rpl_pci_acp6x mt76_connac_lib snd_hda_core snd_hda_scodec_cs35l56_i2c snd_acp_pci kvm_amd mt76 snd_hda_scodec_cs35l56 ucsi_acpi snd_intel_dspcfg snd_amd_acpi_mach snd_acp_legacy_common snd_intel_sdw_acpi mac80211 snd_hda_cirrus_scodec snd_pci_acp6x snd_hwdep typec_ucsi snd_soc_cs35l56_shared kvm spd5118 snd_pcm snd_soc_cs_amp_lib typec snd_pci_acp5x amd_pmf hid_multitouch snd_timer cs_dsp sp5100_tco roles snd_rn_pci_acp3x libarc4 cfg80211 snd_acp_config hp_wmi i2c_piix4 amdtee snd irqbypass i2c_hid_acpi snd_soc_acpi sparse_keymap wmi_bmof rapl i2c_designware_amdisp amdxdna rfkill amd_sfh snd_pci_acp3x i2c_smbus pinctrl_amdisp soundcore thunderbolt serial_multi_instantiate amd_isp4 i2c_hid platform_profile wireless_hotkey amd_pmc mac_hid nft_reject_inet nf_reject_ipv4
+Oct 26 17:24:32 lars-laptop kernel:  nf_reject_ipv6 nft_reject nft_chain_nat nf_nat nf_conntrack nf_defrag_ipv6 nf_defrag_ipv4 nf_tables i2c_dev crypto_user acpi_call(OE) loop nfnetlink ip_tables x_tables dm_crypt encrypted_keys trusted asn1_encoder tee hid_logitech_hidpp hid_logitech_dj dm_mod amdgpu amdxcp i2c_algo_bit drm_ttm_helper ttm drm_exec gpu_sched drm_suballoc_helper nvme drm_panel_backlight_quirks drm_buddy nvme_core polyval_clmulni drm_display_helper ghash_clmulni_intel nvme_keyring aesni_intel video ccp cec nvme_auth wmi serio_raw
+Oct 26 17:24:38 lars-laptop kernel: ccp 0000:c3:00.2: tee: command 0x5 timed out, disabling PSP
+Oct 26 17:24:38 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:39 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:40 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:41 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:42 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:43 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:44 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:45 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:46 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:47 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:48 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:49 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:50 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:51 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:52 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:53 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:54 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:55 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:57 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:58 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:24:59 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:25:00 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:25:01 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+Oct 26 17:25:02 lars-laptop kernel: amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0

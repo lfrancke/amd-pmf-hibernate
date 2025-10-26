@@ -1,0 +1,18 @@
+[2025-10-26 17:22:17.476425377] Script started
+[2025-10-26 17:22:17.520994263] Collected CCP PCI info
+[2025-10-26 17:22:17.529883747] Collected loaded modules info
+[2025-10-26 17:22:17.535662999] Collected modinfo for ccp
+[2025-10-26 17:22:17.539855296] Collected modinfo for amdtee
+[2025-10-26 17:22:17.544618326] Collected modinfo for amd_pmf
+[2025-10-26 17:22:17.549829440] Collected sleep configuration
+[2025-10-26 17:22:17.594447298] Enabled dynamic debug for ccp
+[2025-10-26 17:22:17.613032632] Enabled dynamic debug for amdtee
+[2025-10-26 17:22:20.739249547] HIBERNATING NOW
+[2025-10-26 17:24:32.006464778] RESUMED FROM HIBERNATION
+[2025-10-26 17:25:02.017271675] Starting log collection (10 seconds after resume)
+[2025-10-26 17:25:02.069440479] Collected full dmesg
+[2025-10-26 17:25:02.096588241] Collected filtered dmesg
+[2025-10-26 17:25:02.336086603] Collected full journalctl
+[2025-10-26 17:25:02.375868694] Collected filtered journalctl
+[2025-10-26 17:25:02.380617748] Log collection complete
+[2025-10-26 17:25:02.585524263] Analysis complete

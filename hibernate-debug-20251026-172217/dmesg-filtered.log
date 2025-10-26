@@ -1,0 +1,31 @@
+[    0.771151] ccp 0000:c3:00.2: tee enabled
+[    0.772331] ccp 0000:c3:00.2: psp: TSME enabled
+[    0.772343] ccp 0000:c3:00.2: psp enabled
+[    1.738120] amdgpu 0000:c3:00.0: amdgpu: detected ip block number 3 <psp>
+[   15.674589] amd-pmf AMDI0105:00: registered PMF device successfully
+[   43.204511]  snd_hda_codec_realtek_lib soundwire_bus snd_hda_codec_generic snd_soc_sdca snd_hda_codec_atihdmi snd_hda_codec_hdmi snd_soc_core mt7925e snd_hda_intel snd_compress mt7925_common ac97_bus snd_hda_codec mt792x_lib snd_pcm_dmaengine snd_rpl_pci_acp6x mt76_connac_lib snd_hda_core snd_hda_scodec_cs35l56_i2c snd_acp_pci kvm_amd mt76 snd_hda_scodec_cs35l56 ucsi_acpi snd_intel_dspcfg snd_amd_acpi_mach snd_acp_legacy_common snd_intel_sdw_acpi mac80211 snd_hda_cirrus_scodec snd_pci_acp6x snd_hwdep typec_ucsi snd_soc_cs35l56_shared kvm spd5118 snd_pcm snd_soc_cs_amp_lib typec snd_pci_acp5x amd_pmf hid_multitouch snd_timer cs_dsp sp5100_tco roles snd_rn_pci_acp3x libarc4 cfg80211 snd_acp_config hp_wmi i2c_piix4 amdtee snd irqbypass i2c_hid_acpi snd_soc_acpi sparse_keymap wmi_bmof rapl i2c_designware_amdisp amdxdna rfkill amd_sfh snd_pci_acp3x i2c_smbus pinctrl_amdisp soundcore thunderbolt serial_multi_instantiate amd_isp4 i2c_hid platform_profile wireless_hotkey amd_pmc mac_hid nft_reject_inet nf_reject_ipv4
+[   43.204563]  nf_reject_ipv6 nft_reject nft_chain_nat nf_nat nf_conntrack nf_defrag_ipv6 nf_defrag_ipv4 nf_tables i2c_dev crypto_user acpi_call(OE) loop nfnetlink ip_tables x_tables dm_crypt encrypted_keys trusted asn1_encoder tee hid_logitech_hidpp hid_logitech_dj dm_mod amdgpu amdxcp i2c_algo_bit drm_ttm_helper ttm drm_exec gpu_sched drm_suballoc_helper nvme drm_panel_backlight_quirks drm_buddy nvme_core polyval_clmulni drm_display_helper ghash_clmulni_intel nvme_keyring aesni_intel video ccp cec nvme_auth wmi serio_raw
+[   56.979026] ccp 0000:c3:00.2: tee: command 0x5 timed out, disabling PSP
+[   56.979053] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   57.990641] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   59.013702] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   60.040868] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   61.070690] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   62.088952] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   63.111857] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   64.134993] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   65.158997] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   66.183905] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   67.206108] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   68.230099] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   69.254243] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   70.278303] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   71.302223] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   72.327383] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   73.351476] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   74.375455] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   75.398486] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   76.422571] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   77.446639] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   78.470566] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
+[   79.495814] amd-pmf AMDI0105:00: TEE enact cmd failed. err: ffff000e, ret:0
